@@ -1,0 +1,43 @@
+[
+  {
+    "assignmentType": "System",
+    "definitionVersion": "1.*.*",
+    "displayName": "Allowed resource deployment regions",
+    "enforcementMode": "Default",
+    "id": "/subscriptions/fcf609b3-ee1e-4f41-931a-efb1b2081e45/providers/Microsoft.Authorization/policyAssignments/sys.regionrestriction",
+    "metadata": {
+      "createdBy": "1225dead-d220-444b-8253-362352e6ee53",
+      "createdOn": "2026-06-25T21:50:50.4611916Z",
+      "updatedBy": null,
+      "updatedOn": null
+    },
+    "name": "sys.regionrestriction",
+    "nonComplianceMessages": [
+      {
+        "message": "This policy maintains a set of best available regions where your subscription can deploy resources. The objective of this policy is to ensure that your subscription has full access to Azure services with optimal performance. Should you need additional or different regions, contact support."
+      }
+    ],
+    "parameters": {
+      "listOfAllowedLocations": {
+        "value": [
+          "northcentralus",
+          "southcentralus",
+          "chilecentral",
+          "mexicocentral",
+          "eastus2"
+        ]
+      }
+    },
+    "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/b86dabb9-b578-4d7b-b842-3b45e95769a1",
+    "scope": "/subscriptions/fcf609b3-ee1e-4f41-931a-efb1b2081e45",
+    "systemData": {
+      "createdAt": "2026-06-25T21:50:50.4434018Z",
+      "createdBy": "5da7367f-09c8-493e-8fd4-638089cddec3",
+      "createdByType": "Application",
+      "lastModifiedAt": "2026-06-25T21:50:50.4434018Z",
+      "lastModifiedBy": "5da7367f-09c8-493e-8fd4-638089cddec3",
+      "lastModifiedByType": "Application"
+    },
+    "type": "Microsoft.Authorization/policyAssignments"
+  }
+]
